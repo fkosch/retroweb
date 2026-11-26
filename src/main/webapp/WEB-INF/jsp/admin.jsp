@@ -21,7 +21,6 @@
 		</nav>
 	</div>
 	<h3>Welcome Admin: ${userName}!</h3>
-	</div>
 	<c:import url="include/footer.jsp"/>
 </body>
 </html>
